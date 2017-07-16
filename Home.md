@@ -1,7 +1,11 @@
 # Welcome to the cpanel-backup-script wiki!
 
-## ROAD MAP
-* [Start script](https://github.com/totallycovered/cpanel-backup-script/blob/master/run-backup.php)
+## CONTENTS
+1. [Script Road Map](SCRIPT ROAD MAP)
+2. [TODOs](TODOs)
+
+### SCRIPT ROAD MAP
+* [Start Script](https://github.com/totallycovered/cpanel-backup-script/blob/master/run-backup.php)
   * include [include/serverinfo.php](https://github.com/totallycovered/cpanel-backup-script/blob/master/include/serverinfo.php)
     * get home directory
   * include [config/variables.php](https://github.com/totallycovered/cpanel-backup-script/blob/master/config/variables.php)
@@ -12,14 +16,14 @@
     * FTP port, usually 21
     * Email address to send results
   * Cycle through each client script
-    * grab client script name
-    * include clients/script-name
+    * grab client script file name
+    * include [clients script file](https://github.com/totallycovered/cpanel-backup-script/tree/master/clients)
       * Username used to login to CPanel
       * Password used to login to CPanel
       * Domain name where CPanel is run
       * Set to 1 for SSL (requires SSL support), otherwise will use standard HTTP
       * Set to cPanel skin you use (script won't work if it doesn't match)
-    * include include/backup.pgp script 
+    * include [include/backup.php](https://github.com/totallycovered/cpanel-backup-script/tree/master/include/backup.php) script
       * check if ssl
       * open socket or fail
         * Encode authentication string
@@ -32,9 +36,15 @@
   * email completion
 * end script
 
-### TODOS
-- [x] Finish my changes
-- [ ] Push my commits to GitHub
-- [ ] Open a pull request
+***
+
+### TODOs
+- [x] Start Repo
+- [ ] Make serverinfo.php get more information
+- [ ] Automatically create folders that do not exist
+- [ ] Implement logging system
+- [ ] Implement debug option
+- [ ] Add cleanup.sh script
+- [ ] Make Installer
 
 

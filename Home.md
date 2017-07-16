@@ -1,7 +1,7 @@
 # Welcome to the cpanel-backup-script wiki!
 
 ## CONTENTS
-1. [Script Road Map](SCRIPT ROAD MAP)
+1. [Script Road Map](script-rad-map)
 2. [TODOs](TODOs)
 
 ### SCRIPT ROAD MAP
